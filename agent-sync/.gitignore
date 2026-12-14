@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Default synced workspace
+synced_repo/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
